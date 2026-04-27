@@ -1,0 +1,423 @@
+{
+  "train": [
+    {
+      "case_id": "DET0006501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0024401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0024401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0024401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0006401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0015201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002701",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002701_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002701_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005701",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005701_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005701_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0021701",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0021701_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0021701_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0028801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0026901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0026901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0026901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0008801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0008801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0008801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0039401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0039401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0039401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0028601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0015401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0042601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0000201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0021501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0021501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0021501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0006001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0042501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0040101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0039501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0039501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0039501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0009301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0009301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0009301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0006101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0029001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0029001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0029001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0000801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0006301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0008901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0008901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0008901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0040201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001701",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001701_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001701_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0016101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0016101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0016101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0030901",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0030901_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0030901_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0006201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0006201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001801",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001801_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001801_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0015601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0015601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0007101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0007101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0007101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0000101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0000101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0014201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0014201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0014201_avg_seg.nii.gz"
+    }
+  ],
+  "val": [
+    {
+      "case_id": "DET0009001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0009001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0009001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0042001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0042401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0042401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0044601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0044601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0044601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0010601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0010601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0010601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0037101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0037101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0037101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0028301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0028301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004401",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004401_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004401_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0040001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0040001_avg_seg.nii.gz"
+    }
+  ],
+  "test": [
+    {
+      "case_id": "DET0043101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0043101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0043101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001201_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0014101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0014101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0014101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002001",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002001_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002001_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0035501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0035501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0035501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002501",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002501_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002501_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0003101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0003101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004301",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004301_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004301_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0004701",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004701_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0004701_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0005101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0005101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0001101",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001101_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0001101_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0002601",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002601_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0002601_avg_seg.nii.gz"
+    },
+    {
+      "case_id": "DET0043201",
+      "image": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0043201_avg.nii.gz",
+      "label": "C:\\Users\\User\\Desktop\\\u671f\u672bCV\\data\\raw\\DET0043201_avg_seg.nii.gz"
+    }
+  ]
+}

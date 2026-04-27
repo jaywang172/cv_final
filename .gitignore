@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+
+# Synapse bulk archives (multi-GB; do not commit)
+data/raw/*.zip
+
+# ACDC preprocessed volumes (H5; not part of this repo’s Synapse pipeline)
+data/ACDC_preprocessed/
+
+# Model checkpoints (optional; add if you save weights)
+*.pth
+*.pt
+checkpoints/
